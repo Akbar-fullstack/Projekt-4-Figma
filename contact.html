@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <style>
+.select {
+  width: 260px;
+  position: relative;
+  font-family: Arial, sans-serif; 
+  bottom: 80px;
+left: 90px;
+}
+
+/* Кнопка */
+.select__header {
+  background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%);
+  border-radius: 25px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.select__current {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.select__icon {
+  color: #fff;
+}
+
+/* СПИСОК БЕЗ БОКСА */
+.select__list {
+  display: none;
+  margin-top: 10px;
+}
+
+.select.active .select__list {
+  display: block;
+}
+
+.select__item {
+  padding: 6px 0;
+  font-size: 14px;
+  cursor: pointer;
+  color: #1b1b1b;
+}
+
+.select__item:hover {
+  text-decoration: underline; 
+  color: green ;
+}
+
+.select__item.bold {
+  font-weight: 700;
+}
+.divider {
+  height: 1px;
+  background: #e5e5e5;
+  margin: 6px 0;
+}
+
+</style>
+</head>
+<body>
+    
+<header>
+
+        <nav class="relative bottom-10">
+            <div class="flex justify-around my-10 items-center">
+                <img src="./Frame 64.png" alt="" class="relative left-10">
+                <img src="./Line 1.png" alt="">
+                <h1 class="relative right-10">Качественные детали и узлы <br>для сельскохозяйственной техники</h1>
+                <div class="relative bottom-4">
+                    <img src="./phone.png" alt="" class="relative right-10 top-12">
+                    <p>звонок бесплатный</p>
+                    <span><b>8 800 505 72 32</b></span>
+                </div>
+                <div class="relative bottom-4">
+                    <img src="./mail.png" alt="" class="relative right-10 top-12">
+                    <p>отвечаем быстро</p>
+                    <span><b>info@kd-grupp.com</b></span>
+                </div>
+                <div class="flex gap-5">
+                <img src="./вк.png" alt="" class="h-10">
+                <img src="./button.png" alt="" class="h-10">
+                <img src="./button (1).png" alt="" class="h-10">
+                </div>
+            </div>
+            <div class="flex items-center justify-between px-8 py-3 mx-20">
+
+    <ul class="flex items-center gap-8 text-gray-800 font-semibold text-sm relative bottom-10 ">
+      <li><a href="./index.html" class="hover:text-green-600">ГЛАВНАЯ</a></li>
+      <li>
+        <select onchange="handleCatalogChange(this)"
+          class="bg-white border border-gray-300 rounded-md px-3 py-2 text-gray-700 text-sm focus:outline-none focus:ring focus:border-green-500">
+          <option selected disabled>КАТАЛОГ</option>
+          <option value="sveklo.html">Свеклоуборочная</option>
+          <option value="transporter.html">Транспортер выгрузной</option>
+          <option value="excavator.html">Колесные экскаваторы</option>
+          <option value="backhoe.html">Экскаваторы-погрузчики</option>
+  </div>
+
+  <!-- затемнение + текст -->
+  <div class="absolute inset-0 bg-green-900/60 flex items-center px-12">
+    <div class="text-white max-w-xl">
+      <h1 class="text-3xl font-bold mb-4">
+        Бренд MEDO — российское производство
+      </h1>
+      <p class="mb-6">
+        Транспортные ленты и транспортеры для сельхозтехники
+      </p>
+      <button class="bg-white text-green-700 px-6 py-3 rounded-full">
+        Оставить заявку
+      </button>
+    </div>
+  </div>
+</section>
+        </select>
+      </li>
+
+      <li><a href="./contact1.html" class="hover:text-green-600">О НАС</a></li>
+      <li><a href="./Contact3.html" class="hover:text-green-600">НОВОСТИ</a></li>
+      <li><a href="./Contact2.html" class="hover:text-green-600">КОНТАКТЫ</a></li>
+    </ul>
+    <div>
+        <img src="./Vector.png" alt="" class="relative left-15 bottom-3.5 z-1 items-center">
+      <input type="text" placeholder="поиск по каталогу"
+        class="px-4 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring focus:border-green-500 rounded-3xl bg-gray-100 w-70 h-10 text-center relative bottom-10" style="border-radius: 30px;">
+    </div>
+  </div>
+</nav>
+
+</header>
+
+<main class="flex gap-35">
+  <div class="select" id="customSelect">
+  <div class="select__header">
+    <span class="select__current">Колесные экскаваторы</span>
+    <span class="select__icon">▾</span>
+  </div>
+
+  <div class="select__list" data-aos="flip-up" data-aos-duration="3000" data-aos-delay="300">
+    <div class="select__item"><a href="./about.html">Транспортер выгрузной</a></div>
+    <br>
+    <div class="select__item"><a href="./contact.html">Колесные экскаваторы</a></div>
+    <br>
+    <div class="select__item"><a href="./about1.html">Экскаваторы-погрузчики</a></div>
+    <br>
+
+      <div class="select__item bold"><a href="./about2.html">Картофелеуборочная техника</a></div>
+      <br>
+    <div class="select__item bold"><a href="./contact.html">Комплектующие MEDO</a></div>
+    <br>
+    <div class="select__item bold"><a href="./about2.html">Почвообрабатывающая техника</a></div>
+    <br>
+    <div class="select__item bold"><a href="./contact.html">Кормоуборочная техника</a></div>
+    <br>
+    <div class="select__item bold"><a href="./about.html">Опрыскиватели</a></div>
+    <br>
+    <div class="select__item bold"><a href="./about1.html">Разбрасыватели</a></div>
+    <br>
+    <div class="select__item bold"><a href="./about.html">Зерноуборочная техника</a></div>
+    <br>
+    <div class="select__item bold"><a href="./about2.html">Картофелеуборочная техника</a></div>
+    <br>
+    <div class="select__item bold"><a href="./contact.html">Транспортеры MEDO</a></div>
+    <br>
+    <div class="select__item bold"><a href="./about2.html">Комплектующие MEDO</a></div>
+    <br>
+    <div class="select__item bold"><a href="./contact.html">Почвообрабатывающая техника</a></div>
+    <br>
+    <div class="select__item bold"><a href="./about.html">Кормоуборочная техника</a></div>
+    <br>
+    <div class="select__item bold"><a href="./about1.html">Опрыскиватели</a></div>
+    <br>
+    <div class="select__item bold"><a href="./about1.html">Разбрасыватели</a></div>
+    <br>
+    <div class="select__item bold"><a href="./about.html">Зерноуборочная техника</a></div>
+    <br>
+  </div>
+</div>
+<section>
+  <div class="flex relative bottom-20">
+    <img src="./home.png" alt="" class="h-5 relative top-0.5 right-2">
+    <p class="text-gray-400">Каталог</p>>
+    <p class="text-gray-400">Свеклоуборочная техника</p>   >
+    <p class="text-gray-800">Колесные экскаваторы БР 8060 х 1700 х 161</p>
+  </div>
+  <h1 class="text-4xl font-bold relative bottom-10" id="h1-gradiend" data-aos="fade-up" data-aos-duration="3000" data-aos-delay="100">Колесные экскаваторы БР 8050 х 1700 х 161</h1>
+  <div class="flex">
+    <img data-aos="flip-up" data-aos-duration="3000" data-aos-delay="100" src="./img (1).png" alt="" class="w-80 h-80" style="border-radius: 15px;">
+    <div>
+      <img style="border-radius: 15px;" data-aos="fade-right" data-aos-duration="3000" data-aos-delay="100" src="./img (1).png" alt="" class=" w-30 h-27">
+      <img style="border-radius: 15px;" data-aos="zoom-in" data-aos-duration="3000" data-aos-delay="300" src="./img (1).png" alt="" class="opacity-50 w-30 h-27">
+      <img style="border-radius: 15px;" data-aos="fade-left" data-aos-duration="3000" data-aos-delay="100" src="./img (1).png" alt="" class="opacity-30 w-30 h-27 ">
+    </div>
+    <div class="mx-15 ">
+      <h1 class="text-3xl font-bold">Основные характеристики:</h1>
+      <div class=" my-5">
+        <div>
+        <p>Артикул</p>
+        <hr>
+        <p>Производитель</p>
+        <hr>
+        <p>Ширина</p>  
+        <hr>
+        <p>Кол-во прутков</p>
+        <hr>
+      </div>
+      <div class="relative left-80 bottom-24">
+        <p>1056025611</p>
+        <p>MEDO</p>
+        <p>1700 мм</p>
+        <p>161 шт.</p>
+      </div>
+      </div>
+      <section> 
+         <div class="mt-6">
+        <button id="show-cost-btn" style="background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%); border-radius: 25px;" class=" text-white px-4 py-2 rounded">Показать стоимость</button>
+        <p id="cost-output" class="mt-4 text-xl w-70 h-15 font-semibold text-gray-800"></p>
+      </div>
+      </section>
+    </div>
+  </div>
+  <div>
+    <button class="w-58 h-10 text-white text-center relative   cursor-pointer"
+          style="background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%); border-radius: 25px;"><a
+            href="">Оплата и доставка</a></button>
+            <br>
+            <br><br>
+            <div class="font-bold-600">
+              <p data-aos="zoom-in" data-aos-duration="3000" data-aos-delay="300">Поставляем оригинальные запчасти, а также качественные аналоги. <br>Оказываем услуги по Ремонту и восстановлению деталей, узлов и механизмов. <br><br><br>Помогаем специалистам правильно дефектовать технику и подобрать именно те детали, которые действительно необходимы. <br>Оказываем информационную поддержку технических специалистов при работе с каталогами и определением правильных <br> параметров и характеристик деталей. <br><br><br> Проводим консультации для руководителей о правильной эксплуатации техники, а также определении причин аварийных <br> поломок вследствие нарушений правил выполнения работ и технологии.</p>
+            </div>
+  </div>
+  <div class="my-15">
+    <img src="./bg.png" alt="">
+    <div class="relative z-1 bottom-80 left-20">
+      <h1 class="text-4xl text-white font-bold">Остались вопросы?</h1>
+      <p class="text-gray-300">Оставьте заявку на подбор нужного товара<br>и <em class="text-white font-bold">бесплатную </em>консультацию специалиста</p>
+      <div class="my-10 flex-none bg-white w-90 h-37" style="border-radius: 25px;">
+        <input type="text" placeholder="номер телефона" style="border: solid 1px #DCDCDC; border-radius: 25px;" class="w-78 h-10 px-4 py-2 relative top-7 left-5">
+         <button class="w-78 h-10 text-white text-center relative top-10 left-5    cursor-pointer"
+          style="background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%); border-radius: 25px;"><a
+            href="">ПОЛУЧИТЬ КОНСУЛЬТАЦИЮ</a></button>
+      </div>  
+    </div>
+  </div>
+</section>
+</main>
+
+<footer 9 style="background: #EFEFEF;" class="p-10 relative bottom-50">
+    <div class="flex justify-between"><img src="./Frame 64.png" alt="" class="mx-20">
+      <div class="flex gap-3 w-10 h-10 relative right-50"> <img src="./вк.png" alt=""> <img src="./тг.png" alt=""> <img
+          src="./ватап.png" alt=""></div>
+    </div>
+    <div class="flex justify-around my-15">
+      <div>
+        <h2 class="text-2xl text-black">Информация</h2>
+        <br>
+        <p class="text-gray-600">О нас</p>
+        <br>
+        <p class="text-gray-600">Партнерам</p>
+        <br>
+        <p class="text-gray-600">Карьера</p>
+        <br>
+        <p class="text-gray-600">Контакты</p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Каталог</h2>
+        <br>
+        <p class="text-gray-600">Свеклоуборочная <br>техника</p>
+        <br>
+        <p class="text-gray-600">Картофелеуборочная <br>техника</p>
+        <br>
+        <p class="text-gray-600">Транспортеры MEDO</p>
+        <br>
+        <p class="text-gray-600">Транспортеры MEDO</p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Блог</h2>
+        <br>
+        <p class="text-gray-600">Новости</p>
+        <br>
+        <p class="text-gray-600">События</p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Адрес</h2>
+        <p class="text-gray-600">юридический и фактический:</p>
+        <p class="text-black"><b>117638, Россия, г. Москва, <br>ул. Криворожская, д. 6А, <br> стр. 2, пом. 236</b></p>
+        <br>
+        <p class="text-gray-600">адрес производства</p>
+        <p class="text-black"><b>г. Брянск, Московский проезд, д10а</b></p>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Контакты</h2>
+        <br>
+        <p class="text-gray-600">звонок бесплатный</p>
+        <p class="text-black"><b>8 800 505 72 32</b></p>
+        <br>
+        <p class="text-gray-600">электронная почта</p>
+        <p class="text-black"><b>info@kd-grupp.com</b></p>
+        <br>
+        <button style="color:#36895F; border: solid 2px #36895F; border-radius: 25px;" class="w-40 h-10">написать
+          нам</button>
+      </div>
+    </div>
+    <div>
+      <div class="flex justify-between">
+        <p class="text-gray-600 mx-20">© 2020 ООО «КД-Групп». Все права защищены</p>
+        <p class="text-gray-600 relative right-20">Разработка и продвижение SilverDuck</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+<script>
+  const select = document.getElementById('customSelect');
+  const header = select.querySelector('.select__header');
+  const current = select.querySelector('.select__current');
+  const items = select.querySelectorAll('.select__item');
+
+  header.addEventListener('click', () => {
+    select.classList.toggle('active');
+  });
+
+  items.forEach(item => {
+    item.addEventListener('click', () => {
+      current.textContent = item.textContent;
+      select.classList.remove('active');
+    });
+  });
+
+  document.addEventListener('click', e => {
+    if (!select.contains(e.target)) {
+      select.classList.remove('active');
+    }
+  });
+</script>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="./script.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>

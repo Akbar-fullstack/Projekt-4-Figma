@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Новости - КД-ГРУПП</title>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="flex justify-around my-10 items-center">
+        <img src="./Frame 64.png" alt="" class="relative left-10">
+        <img src="./Line 1.png" alt="">
+        <h1 class="relative right-10">Качественные детали и узлы <br>для сельскохозяйственной техники</h1>
+        <div class="relative bottom-4">
+          <img src="./phone.png" alt="" class="relative right-10 top-12">
+          <p>звонок бесплатный</p>
+          <span><b>8 800 505 72 32</b></span>
+        </div>
+        <div class="relative bottom-4">
+          <img src="./mail.png" alt="" class="relative right-10 top-12">
+          <p>отвечаем быстро</p>
+          <span><b>info@kd-grupp.com</b></span>
+        </div>
+        <div class="flex gap-5">
+          <img src="./вк.png" alt="" class="h-10">
+          <img src="./button.png" alt="" class="h-10">
+          <img src="./button (1).png" alt="" class="h-10">
+        </div>
+      </div>
+      <div class="flex items-center justify-between px-8 py-3 mx-20">
+
+        <ul class="flex items-center gap-8 text-gray-800 font-semibold text-sm relative bottom-10">
+          <li><a href="./index.html" class="hover:text-green-600">ГЛАВНАЯ</a></li>
+          <li>
+            <select onchange="handleCatalogChange(this)"
+              class="bg-white border border-gray-300 rounded-md px-3 py-2 text-gray-700 text-sm focus:outline-none focus:ring focus:border-green-500">
+              <option selected disabled>КАТАЛОГ</option>
+              <option value="./about.html">Свеклоуборочная</option>
+              <option value="transporter.html">Транспортер выгрузной</option>
+              <option value="excavator.html">Колесные экскаваторы</option>
+              <option value="backhoe.html">Экскаваторы-погрузчики</option>
+            </select>
+          </li>
+
+          <li><a href="./contact1.html" class="hover:text-green-600">О НАС</a></li>
+          <li><a href="./Contact3.html" class="hover:text-green-600">НОВОСТИ</a></li>
+          <li><a href="./Contact2.html" class="hover:text-green-600">КОНТАКТЫ</a></li>
+        </ul>
+        <div>
+          <img src="./Vector.png" alt="" class="relative bottom-3 left-15 z-1">
+          <input type="text" placeholder="поиск по каталогу"
+            class="px-4 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring focus:border-green-500 rounded-3xl bg-gray-100 relative bottom-10 w-70 h-10 text-center"
+            style="border-radius: 30px;">
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="my-10 mx-20">
+      <h2 data-aos="zoom-in" class="text-4xl text-center font-bold mb-16">Свежие новости</h2>
+
+      <div class="grid grid-cols-3 gap-8">
+        <div data-aos="fade-up" data-aos-delay="100"
+          style="border-radius: 15px; box-shadow: 0px 0px 30px 0px #BABABA4D;"
+          class="bg-white overflow-hidden hover:shadow-2xl transition cursor-pointer">
+          <div style="background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%);"
+            class="h-40 flex items-center justify-center text-white text-4xl font-bold">
+            📰
+          </div>
+          <div class="p-6">
+            <p class="text-green-600 text-sm font-bold mb-2">18 декабря 2025</p>
+            <h3 class="text-xl font-bold mb-3">Запуск нового каталога MEDO</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+              Расширили ассортимент транспортеров. Добавили 50 новых позиций с улучшенными характеристиками.
+            </p>
+            <a href="#" class="text-green-600 font-bold text-sm hover:text-green-700">Читать далее →</a>
+          </div>
+        </div>
+
+     
+        <div data-aos="fade-up" data-aos-delay="200"
+          style="border-radius: 15px; box-shadow: 0px 0px 30px 0px #BABABA4D;"
+          class="bg-white overflow-hidden hover:shadow-2xl transition cursor-pointer">
+          <div style="background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%);"
+            class="h-40 flex items-center justify-center text-white text-4xl font-bold">
+            🏆
+          </div>
+          <div class="p-6">
+            <p class="text-green-600 text-sm font-bold mb-2">15 декабря 2025</p>
+            <h3 class="text-xl font-bold mb-3">Награда за качество</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+              Получили сертификат качества ISO 9001 за высокие стандарты производства.
+            </p>
+            <a href="#" class="text-green-600 font-bold text-sm hover:text-green-700">Читать далее →</a>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="300"
+          style="border-radius: 15px; box-shadow: 0px 0px 30px 0px #BABABA4D;"
+          class="bg-white overflow-hidden hover:shadow-2xl transition cursor-pointer">
+          <div style="background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%);"
+            class="h-40 flex items-center justify-center text-white text-4xl font-bold">
+            🚀
+          </div>
+          <div class="p-6">
+            <p class="text-green-600 text-sm font-bold mb-2">10 декабря 2025</p>
+            <h3 class="text-xl font-bold mb-3">Открытие филиала в Самарканде</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+              Официально запустили производственный филиал с современным оборудованием.
+            </p>
+            <a href="#" class="text-green-600 font-bold text-sm hover:text-green-700">Читать далее →</a>
+          </div>
+        </div>
+
+
+        <div data-aos="fade-up" data-aos-delay="100"
+          style="border-radius: 15px; box-shadow: 0px 0px 30px 0px #BABABA4D;"
+          class="bg-white overflow-hidden hover:shadow-2xl transition cursor-pointer">
+          <div style="background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%);"
+            class="h-40 flex items-center justify-center text-white text-4xl font-bold">
+            💼
+          </div>
+          <div class="p-6">
+            <p class="text-green-600 text-sm font-bold mb-2">5 декабря 2024</p>
+            <h3 class="text-xl font-bold mb-3">Новое партнёрство</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+              Подписали контракт с крупнейшей сельхозкомпанией. Расширяем рынок сбыта.
+            </p>
+            <a href="#" class="text-green-600 font-bold text-sm hover:text-green-700">Читать далее →</a>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="200"
+          style="border-radius: 15px; box-shadow: 0px 0px 30px 0px #BABABA4D;"
+          class="bg-white overflow-hidden hover:shadow-2xl transition cursor-pointer">
+          <div style="background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%);"
+            class="h-40 flex items-center justify-center text-white text-4xl font-bold">
+            👥
+          </div>
+          <div class="p-6">
+            <p class="text-green-600 text-sm font-bold mb-2">1 декабря 2025</p>
+            <h3 class="text-xl font-bold mb-3">Расширение команды</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+              Пополнили штат инженерами и специалистами по логистике. Укрепляем команду.
+            </p>
+            <a href="#" class="text-green-600 font-bold text-sm hover:text-green-700">Читать далее →</a>
+          </div>
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="300"
+          style="border-radius: 15px; box-shadow: 0px 0px 30px 0px #BABABA4D;"
+          class="bg-white overflow-hidden hover:shadow-2xl transition cursor-pointer">
+          <div style="background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%);"
+            class="h-40 flex items-center justify-center text-white text-4xl font-bold">
+            📊
+          </div>
+          <div class="p-6">
+            <p class="text-green-600 text-sm font-bold mb-2">25 ноября 2025</p>
+            <h3 class="text-xl font-bold mb-3">Рост продаж на 45%</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-4">
+              Показали рост продаж в четвёртом квартале. Спасибо вам за поддержку!
+            </p>
+            <a href="#" class="text-green-600 font-bold text-sm hover:text-green-700">Читать далее →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+  </main>
+
+  <br><br>
+  <footer style="background: #EFEFEF;" class="p-10">
+    <div class="flex justify-between"><img src="./Frame 64.png" alt="" class="mx-20">
+      <div class="flex gap-3 w-10 h-10 relative right-50"> <img src="./вк.png" alt=""> <img src="./тг.png" alt=""> <img
+          src="./ватап.png" alt=""></div>
+    </div>
+    <div class="flex justify-around my-15">
+      <div>
+        <h2 class="text-2xl text-black">Информация</h2>
+        <br>
+        <p class="text-gray-600"><a href="./contact1.html" class="hover:text-green-600">О нас</a></p>
+        <br>
+        <p class="text-gray-600">Партнерам</p>
+        <br>
+        <p class="text-gray-600">Карьера</p>
+        <br>
+        <p class="text-gray-600"><a href="./Contact2.html" class="hover:text-green-600">Контакты</a></p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Каталог</h2>
+        <br>
+        <p class="text-gray-600">Свеклоуборочная <br>техника</p>
+        <br>
+        <p class="text-gray-600">Картофелеуборочная <br>техника</p>
+        <br>
+        <p class="text-gray-600">Транспортеры MEDO</p>
+        <br>
+        <p class="text-gray-600">Транспортеры MEDO</p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Блог</h2>
+        <br>
+        <p class="text-gray-600"><a href="./Contact3.html" class="hover:text-green-600">Новости</a></p>
+        <br>
+        <p class="text-gray-600">События</p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Адрес</h2>
+        <p class="text-gray-600">юридический и фактический:</p>
+        <p class="text-black"><b>117638, Россия, г. Москва, <br>ул. Криворожская, д. 6А, <br> стр. 2, пом. 236</b></p>
+        <br>
+        <p class="text-gray-600">адрес производства</p>
+        <p class="text-black"><b>г. Брянск, Московский проезд, д10а</b></p>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Контакты</h2>
+        <br>
+        <p class="text-gray-600">звонок бесплатный</p>
+        <p class="text-black"><b>8 800 505 72 32</b></p>
+        <br>
+        <p class="text-gray-600">электронная почта</p>
+        <p class="text-black"><b>info@kd-grupp.com</b></p>
+        <br>
+        <button style="color:#36895F; border: solid 2px #36895F; border-radius: 25px;" class="w-40 h-10">написать
+          нам</button>
+      </div>
+    </div>
+    <div>
+      <div class="flex justify-between">
+        <p class="text-gray-600 mx-20">© 2020 ООО «КД-Групп». Все права защищены</p>
+        <p class="text-gray-600 relative right-20">Разработка и продвижение SilverDuck</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="./script.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>

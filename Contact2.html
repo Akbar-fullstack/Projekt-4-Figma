@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Контакты - КД-ГРУПП</title>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="flex justify-around my-10 items-center">
+        <img src="./Frame 64.png" alt="" class="relative left-10">
+        <img src="./Line 1.png" alt="">
+        <h1 class="relative right-10">Качественные детали и узлы <br>для сельскохозяйственной техники</h1>
+        <div class="relative bottom-4">
+          <img src="./phone.png" alt="" class="relative right-10 top-12">
+          <p>звонок бесплатный</p>
+          <span><b>8 800 505 72 32</b></span>
+        </div>
+        <div class="relative bottom-4">
+          <img src="./mail.png" alt="" class="relative right-10 top-12">
+          <p>отвечаем быстро</p>
+          <span><b>info@kd-grupp.com</b></span>
+        </div>
+        <div class="flex gap-5">
+          <img src="./вк.png" alt="" class="h-10">
+          <img src="./button.png" alt="" class="h-10">
+          <img src="./button (1).png" alt="" class="h-10">
+        </div>
+      </div>
+      <div class="flex items-center justify-between px-8 py-3 mx-20">
+        <ul class="flex items-center gap-8 text-gray-800 font-semibold text-sm relative bottom-10">
+          <li><a href="./index.html" class="hover:text-green-600">ГЛАВНАЯ</a></li>
+          <li>
+            <select onchange="handleCatalogChange(this)"
+              class="bg-white border border-gray-300 rounded-md px-3 py-2 text-gray-700 text-sm focus:outline-none focus:ring focus:border-green-500">
+              <option selected disabled>КАТАЛОГ</option>
+              <option value="./about.html">Свеклоуборочная</option>
+              <option value="transporter.html">Транспортер выгрузной</option>
+              <option value="excavator.html">Колесные экскаваторы</option>
+              <option value="backhoe.html">Экскаваторы-погрузчики</option>
+            </select>
+          </li>
+          <li><a href="./contact1.html" class="hover:text-green-600">О НАС</a></li>
+          <li><a href="./Contact3.html" class="hover:text-green-600">НОВОСТИ</a></li>
+          <li><a href="./Contact2.html" class="hover:text-green-600">КОНТАКТЫ</a></li>
+        </ul>
+        <div>
+          <img src="./Vector.png" alt="" class="relative z-1 bottom-3 left-15 items-center">
+          <input type="text" placeholder="поиск по каталогу"
+            class="px-4 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring focus:border-green-500 rounded-3xl bg-gray-100 w-70 h-10 relative bottom-10 text-center"
+            style="border-radius: 30px;">
+        </div>
+      </div>
+    </nav>
+
+    <!-- Героический баннер контактов -->
+   
+  </header>
+
+  <main>
+    <!-- Контактная информация -->
+    <section class="my- mx-20">
+      <h2 data-aos="zoom-in" class="text-5xl font-bold text-center mb-4">Способы связи</h2>
+      <p class="text-center text-gray-600 mb-20 text-lg">Выберите удобный способ связи</p>
+      
+      <div class="grid grid-cols-3 gap-6 mb-20">
+        <!-- Адрес 1 -->
+        <div data-aos="fade-up" class="group">
+          <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-8 rounded-2xl  transition duration-300 h-full border-2 border-transparent hover:border-indigo-300">
+            <div class="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-lg flex items-center justify-center mb-6  transition">
+              <span class="text-3xl">🏢</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-800">Москва</h3>
+            <p class="text-gray-700 mb-4 leading-relaxed">
+              <b>117638</b><br>
+              <b>ул. Криворожская, 6А</b><br>
+              <b>стр. 2, пом. 236</b>
+            </p>
+            <p class="text-indigo-600 font-bold text-sm">Пн-Пт: 09:00-18:00</p>
+          </div>
+        </div>
+
+        <!-- Адрес 2 -->
+        <div data-aos="fade-up" data-aos-delay="100" class="group">
+          <div class="bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-2xl  transition duration-300 h-full border-2 border-transparent hover:border-purple-300">
+            <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center mb-6 transition">
+              <span class="text-3xl">🏭</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-800">Самарканд</h3>
+            <p class="text-gray-700 mb-4 leading-relaxed">
+              <b>Московский проезд</b><br>
+              <b>д. 10а</b><br>
+              <b>Производство MEDO</b>
+            </p>
+            <p class="text-purple-600 font-bold text-sm">Пн-Пт: 08:00-17:00</p>
+          </div>
+        </div>
+
+        <!-- Прямые контакты -->
+        <div data-aos="fade-up" data-aos-delay="200" class="group">
+          <div class="bg-gradient-to-br from-cyan-50 to-blue-50 p-8 rounded-2xl  transition duration-300 h-full border-2 border-transparent hover:border-cyan-300">
+            <div class="w-16 h-16 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-lg flex items-center justify-center mb-6  transition">
+              <span class="text-3xl">📞</span>
+            </div>
+            <h3 class="text-2xl font-bold mb-4 text-gray-800">Прямые контакты</h3>
+            <div class="space-y-3 mb-4">
+              <p class="text-gray-700">
+                <a href="tel:88005057232" class="text-cyan-600 hover:text-cyan-700 font-bold text-lg">8 800 505 72 32</a>
+              </p>
+              <p class="text-gray-700">
+                <a href="mailto:info@kd-grupp.com" class="text-cyan-600 hover:text-cyan-700 break-all">info@kd-grupp.com</a>
+              </p>
+            </div>
+            <p class="text-cyan-600 font-bold text-sm">✓ Звонок бесплатный</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Карта -->
+      <div data-aos="zoom-in" class="mb-16">
+        <h3 class="text-2xl font-bold mb-6">Найдите нас на карте</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3030.7449999999998!2d69.24011!3d41.299500!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b57a4a4a4a5%3A0x1234567890abcdef!2sSoul%20restotan!5e0!3m2!1sen!2s!4v1234567890" width="100%" height="500" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <!-- Форма обратной связи -->
+    <section class="my-24 mx-20">
+      <div class="grid grid-cols-2 gap-20 items-center">
+        <!-- Левая колонка - Форма -->
+        <div data-aos="fade-right" class="bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 p-12 rounded-3xl text-white">
+          <h2 class="text-3xl font-bold mb-8">Оставьте заявку</h2>
+          <form class="space-y-5" id="contactForm">
+            <div>
+              <input type="text" placeholder="Ваше имя" required
+                class="w-full px-5 py-3 bg-white/90 backdrop-blur text-gray-800 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-white placeholder-gray-500 transition">
+            </div>
+
+            <div>
+              <input type="tel" placeholder="Телефон *" required
+                class="w-full px-5 py-3 bg-white/90 backdrop-blur text-gray-800 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-white placeholder-gray-500 transition">
+            </div>
+
+            <div>
+              <input type="email" placeholder="Email"
+                class="w-full px-5 py-3 bg-white/90 backdrop-blur text-gray-800 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-white placeholder-gray-500 transition">
+            </div>
+
+           
+         
+
+            
+
+            <button type="submit" class="w-full bg-white text-indigo-600 font-bold py-3 rounded-xl hover:bg-opacity-90 transition shadow-lg">
+              Отправить заявку
+            </button>
+          </form>
+        </div>
+
+        <!-- Правая колонка - Информация -->
+        <div data-aos="fade-left">
+          <h2 class="text-3xl font-bold mb-8 text-gray-800">Почему мы?</h2>
+          
+          <div class="space-y-6">
+            <div class="flex gap-5 group">
+              <div class="w-14 h-14 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition">
+                <span class="text-2xl">⚡</span>
+              </div>
+              <div>
+                <h4 class="font-bold text-lg text-gray-800 mb-1">Быстрый ответ</h4>
+                <p class="text-gray-600">Ответим в течение часа на все ваши вопросы</p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 group">
+              <div class="w-14 h-14 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition">
+                <span class="text-2xl">🎯</span>
+              </div>
+              <div>
+                <h4 class="font-bold text-lg text-gray-800 mb-1">Бесплатная консультация</h4>
+                <p class="text-gray-600">Получите профессиональный совет от специалистов</p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 group">
+              <div class="w-14 h-14 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition">
+                <span class="text-2xl">✅</span>
+              </div>
+              <div>
+                <h4 class="font-bold text-lg text-gray-800 mb-1">Персональный подход</h4>
+                <p class="text-gray-600">Каждый клиент получает индивидуальное решение</p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 group">
+              <div class="w-14 h-14 bg-gradient-to-br from-pink-500 to-red-500 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition">
+                <span class="text-2xl">🚀</span>
+              </div>
+              <div>
+                <h4 class="font-bold text-lg text-gray-800 mb-1">Быстрая доставка</h4>
+                <p class="text-gray-600">Доставляем по всей России за 3-7 дней</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Социальные сети -->
+    <section data-aos="zoom-in" class="my-24 mx-20 bg-gradient-to-r from-gray-900 via-indigo-900 to-gray-900 text-white p-16 rounded-3xl text-center">
+      <h2 class="text-4xl font-bold mb-4">Мы в социальных сетях</h2>
+      <p class="text-gray-300 mb-12 text-lg">Подписывайтесь и следите за нашими обновлениями</p>
+      <div class="flex gap-6 justify-center flex-wrap">
+        <a href="#" class="group w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-700 rounded-full flex items-center justify-center text-2xl hover:shadow-2xl transform group-hover:scale-125 transition">
+          f
+        </a>
+        <a href="#" class="group w-16 h-16 bg-gradient-to-br from-sky-500 to-sky-600 rounded-full flex items-center justify-center text-2xl hover:shadow-2xl transform group-hover:scale-125 transition">
+          𝕏
+        </a>
+        <a href="#" class="group w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-500 rounded-full flex items-center justify-center text-2xl hover:shadow-2xl transform group-hover:scale-125 transition">
+          📷
+        </a>
+        <a href="#" class="group w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-full flex items-center justify-center text-2xl hover:shadow-2xl transform group-hover:scale-125 transition">
+          💬
+        </a>
+        <a href="#" class="group w-16 h-16 bg-gradient-to-br from-red-600 to-red-700 rounded-full flex items-center justify-center text-2xl hover:shadow-2xl transform group-hover:scale-125 transition">
+          ▶️
+        </a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    
+
+    <!-- CTA блок -->
+    <section data-aos="zoom-in" class="my-20 mx-20 bg-gradient-to-r from-green-600 to-green-700 text-white p-12 rounded-lg text-center">
+      <h2 class="text-3xl font-bold mb-4">Готовы начать?</h2>
+      <p class="text-lg mb-8">Свяжитесь с нами прямо сейчас и получите предложение специально для вас</p>
+      <div class="flex gap-4 justify-center">
+        <a href="" class="bg-white text-green-600 px-8 py-3 rounded-full font-bold hover:shadow-lg transition">
+          ☎️ Позвонить
+        </a>
+        <a href="" class="border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-green-800 transition">
+          ✉️ Написать
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <br><br>
+  <footer style="background: #EFEFEF;" class="p-10">
+    <div class="flex justify-between"><img src="./Frame 64.png" alt="" class="mx-20">
+      <div class="flex gap-3 w-10 h-10 relative right-50"> <img src="./вк.png" alt=""> <img src="./тг.png" alt=""> <img src="./ватап.png" alt=""></div>
+    </div>
+    <div class="flex justify-around my-15">
+      <div>
+        <h2 class="text-2xl text-black">Информация</h2>
+        <br>
+        <p class="text-gray-600"><a href="./contact1.html" class="hover:text-green-600">О нас</a></p>
+        <br>
+
+        <br>
+        <p class="text-gray-600">Карьера</p>
+        <br>
+        <p class="text-gray-600"><a href="./Contact2.html" class="hover:text-green-600">Контакты</a></p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Каталог</h2>
+        <br>
+        <p class="text-gray-600">Свеклоуборочная <br>техника</p>
+        <br>
+        <p class="text-gray-600">Картофелеуборочная <br>техника</p>
+        <br>
+        <p class="text-gray-600">Транспортеры MEDO</p>
+        <br>
+        <p class="text-gray-600">Транспортеры MEDO</p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Блог</h2>
+        <br>
+        <p class="text-gray-600">Новости</p>
+        <br>
+        <p class="text-gray-600">События</p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Адрес</h2>
+        <p class="text-gray-600">юридический и фактический:</p>
+        <p class="text-black"><b>117638, Россия, г. Москва, <br>ул. Криворожская, д. 6А, <br> стр. 2, пом. 236</b></p>
+        <br>
+        <p class="text-gray-600">адрес производства</p>
+        <p class="text-black"><b>г. Брянск, Московский проезд, д10а</b></p>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Контакты</h2>
+        <br>
+        <p class="text-gray-600">звонок бесплатный</p>
+        <p class="text-black"><b>8 800 505 72 32</b></p>
+        <br>
+        <p class="text-gray-600">электронная почта</p>
+        <p class="text-black"><b>info@kd-grupp.com</b></p>
+        <br>
+        <button style="color:#36895F; border: solid 2px #36895F; border-radius: 25px;" class="w-40 h-10">написать нам</button>
+      </div>
+    </div>
+    <div>
+      <div class="flex justify-between">
+        <p class="text-gray-600 mx-20">© 2020 ООО «КД-Групп». Все права защищены</p>
+        <p class="text-gray-600 relative right-20">Разработка и продвижение SilverDuck</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="./script.js"></script>
+  <script>
+    AOS.init();
+    
+    // Обработка формы контактов
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Спасибо! Ваша заявка отправлена. Мы свяжемся с вами в ближайшее время.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="style.css">
+  <title>О НАС </title>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="flex justify-around my-10 items-center">
+        <img src="./Frame 64.png" alt="" class="relative left-10">
+        <img src="./Line 1.png" alt="">
+        <h1 class="relative right-10">Качественные детали и узлы <br>для сельскохозяйственной техники</h1>
+        <div class="relative bottom-4">
+          <img src="./phone.png" alt="" class="relative right-10 top-12">
+          <p>звонок бесплатный</p>
+          <span><b>8 800 505 72 32</b></span>
+        </div>
+        <div class="relative bottom-4">
+          <img src="./mail.png" alt="" class="relative right-10 top-12">
+          <p>отвечаем быстро</p>
+          <span><b>info@kd-grupp.com</b></span>
+        </div>
+        <div class="flex gap-5">
+          <img src="./вк.png" alt="" class="h-10">
+          <img src="./button.png" alt="" class="h-10">
+          <img src="./button (1).png" alt="" class="h-10">
+        </div>
+      </div>
+      <div class="flex items-center justify-between px-8 py-3 mx-20">
+
+        <ul class="flex items-center gap-8 text-gray-800 font-semibold text-sm relative bottom-10">
+          <li><a href="./index.html" class="hover:text-green-600">ГЛАВНАЯ</a></li>
+          <li>
+            <select onchange="handleCatalogChange(this)"
+              class="bg-white border border-gray-300 rounded-md px-3 py-2 text-gray-700 text-sm focus:outline-none focus:ring focus:border-green-500">
+              <option selected disabled><a href="./about.html">КАТАЛОГ</a></option>
+              <option value="./about.html"><a href="./about.html">Свеклоуборочная</a></option>
+              <option value="transporter.html">Транспортер выгрузной</option>
+              <option value="excavator.html">Колесные экскаваторы</option>
+              <option value="backhoe.html">Экскаваторы-погрузчики</option>
+            </select>
+          </li>
+
+          <li><a href="./contact1.html" class="hover:text-green-600">О НАС</a></li>
+          <li><a href="./Contact3.html" class="hover:text-green-600">НОВОСТИ</a></li>
+          <li><a href="./Contact2.html" class="hover:text-green-600">КОНТАКТЫ</a></li>
+        </ul>
+        <div>
+          <img src="./Vector.png" alt="" class="relative z-1 bottom-3 left-15 items-center">
+          <input type="text" placeholder="поиск по каталогу"
+            class="px-4 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:ring focus:border-green-500 rounded-3xl bg-gray-100 w-70 h-10 relative bottom-10 text-center"
+            style="border-radius: 30px;">
+        </div>
+      </div>
+    </nav>
+
+  </header>
+
+  <main>
+    <!-- История компании -->
+    <section class=" mx-20">
+      <div class="text-center mb-16">
+        <h2 data-aos="fade-up" class="text-4xl font-bold mb-4">Наша история</h2>
+        <p class="text-gray-600 text-lg">От небольших начинаний к лидерству рынка</p>
+      </div>
+
+      <div class="flex gap-10 items-center">
+        <div data-aos="fade-right" data-aos-duration="2000" class="flex-1">
+          <div class="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-lg">
+            <h3 class="text-2xl font-bold text-green-900 mb-4">Основание и развитие</h3>
+            <p class="text-gray-700 leading-relaxed mb-4">
+              ООО «КД-ГРУПП» была основана 2010 году командой опытных инженеров-производственников с глубокими знаниями в области сельскохозяйственной и специальной техники. Наша миссия — обеспечить аграриев качественными комплектующими и услугами.
+            </p>
+            <p class="text-gray-700 leading-relaxed">
+              Основной состав компании сформирован из профессионалов, которые не понаслышке знают все трудности, с которыми Вам приходится сталкиваться в процессе работы с техникой.
+            </p>
+          </div>
+        </div>
+        <div data-aos="fade-left" data-aos-duration="2000" class="flex-1">
+          <img src="./main banner.png" alt="История компании" class="rounded-lg shadow-lg w-full">
+        </div>
+      </div>
+    </section>
+
+    <!-- Ценности компании -->
+ 
+     
+
+    <!-- Преимущества -->
+    <section class="my-20 mx-20">
+      <h2 data-aos="zoom-in" class="text-4xl font-bold text-center mb-16">Почему выбирают нас</h2>
+      
+      <div class="grid grid-cols-2 gap-8">
+        <div data-aos="fade-right" class="flex gap-4 items-start">
+          <div class="flex-shrink-0">
+            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white">
+              ✓
+            </div>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Собственное производство</h3>
+            <p class="text-gray-600">Производим транспортеры под брендом MEDO с полным контролем качества на каждом этапе</p>
+          </div>
+        </div>
+
+        <div data-aos="fade-left" class="flex gap-4 items-start">
+          <div class="flex-shrink-0">
+            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white">
+              ✓
+            </div>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Опытная команда</h3>
+            <p class="text-gray-600">15+ специалистов с глубокими знаниями в области сельхозтехники и производства</p>
+          </div>
+        </div>
+
+        <div data-aos="fade-right" class="flex gap-4 items-start">
+          <div class="flex-shrink-0">
+            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white">
+              ✓
+            </div>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Услуги восстановления</h3>
+            <p class="text-gray-600">Восстанавливаем изношенные транспортеры с заменой всех комплектующих на новые</p>
+          </div>
+        </div>
+
+        <div data-aos="fade-left" class="flex gap-4 items-start">
+          <div class="flex-shrink-0">
+            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white">
+              ✓
+            </div>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Быстрая доставка</h3>
+            <p class="text-gray-600">Сроки выполнения заказа в кратчайшие сроки по всему Миру</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Статистика -->
+    <section data-aos="zoom-in" class="my-20 mx-20 bg-gradient-to-r from-green-600 to-green-700 text-white p-12 rounded-lg">
+      <div class="grid grid-cols-4 gap-8 text-center">
+        <div>
+          <h3 class="text-5xl font-bold mb-2">500+</h3>
+          <p class="text-lg opacity-90">товаров в каталоге</p>
+        </div>
+        <div>
+          <h3 class="text-5xl font-bold mb-2">300+</h3>
+          <p class="text-lg opacity-90">довольных клиентов</p>
+        </div>
+        <div>
+          <h3 class="text-5xl font-bold mb-2">15</h3>
+          <p class="text-lg opacity-90">профессионалов команды</p>
+        </div>
+        <div>
+          <h3 class="text-5xl font-bold mb-2">10+</h3>
+          <p class="text-lg opacity-90">лет опыта</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Направления деятельности -->
+    <section class="my-20 mx-20">
+      <h2 data-aos="zoom-in" class="text-4xl font-bold text-center mb-16">Наши направления</h2>
+      
+      <div class="grid grid-cols-3 gap-8">
+        <div data-aos="fade-up" class="bg-white border-2 border-green-200 p-8 rounded-lg  transition">
+          <h3 class="text-2xl font-bold text-green-700 mb-4">Поставка комплектующих</h3>
+          <p class="text-gray-600 mb-4">
+            Широкий ассортимент качественных деталей и узлов для сельскохозяйственной техники
+          </p>
+          <a href="./about.html" class="text-green-600 font-bold hover:text-green-700">Перейти в каталог →</a>
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="100" class="bg-white border-2 border-green-200 p-8 rounded-lg  transition">
+          <h3 class="text-2xl font-bold text-green-700 mb-4">Производство MEDO</h3>
+          <p class="text-gray-600 mb-4">
+            Транспортеры собственного производства для уборки урожая овощных культур
+          </p>
+          <a href="./about.html" class="text-green-600 font-bold hover:text-green-700">Подробнее →</a>
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="200" class="bg-white border-2 border-green-200 p-8 rounded-lg transition">
+          <h3 class="text-2xl font-bold text-green-700 mb-4">Услуги восстановления</h3>
+          <p class="text-gray-600 mb-4">
+            Восстановление транспортеров, замена ремней, пластин, заклёпок и замков
+          </p>
+          <a href="./contact.html" class="text-green-600 font-bold hover:text-green-700">Заказать →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Призыв к действию -->
+    <section data-aos="zoom-in" class="my-20 mx-20 bg-green-50 p-12 rounded-lg text-center">
+      <h2 class="text-3xl font-bold mb-4">Готовы сотрудничать с нами?</h2>
+      <p class="text-gray-600 mb-8 text-lg">Свяжитесь с нами и узнайте, как мы можем помочь вашему бизнесу</p>
+      <div class="flex gap-4 justify-center">
+        <button class="bg-gradient-to-r from-green-600 to-green-700 text-white px-8 py-3 rounded-full font-bold hover:shadow-lg transition">
+          Оставить заявку
+        </button>
+        <button class="border-2 border-green-600 text-green-600 px-8 py-3 rounded-full font-bold hover:bg-green-50 transition">
+          <a href="./contact.html">Связаться с нами</a>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <br><br>
+  <footer style="background: #EFEFEF;" class="p-10">
+    <div class="flex justify-between"><img src="./Frame 64.png" alt="" class="mx-20">
+      <div class="flex gap-3 w-10 h-10 relative right-50"> <img src="./вк.png" alt=""> <img src="./тг.png" alt=""> <img
+          src="./ватап.png" alt=""></div>
+    </div>
+    <div class="flex justify-around my-15">
+      <div>
+        <h2 class="text-2xl text-black">Информация</h2>
+        <br>
+        <p class="text-gray-600">О нас</p>
+        <br>
+        <p class="text-gray-600">Партнерам</p>
+        <br>
+        <p class="text-gray-600">Карьера</p>
+        <br>
+        <p class="text-gray-600">Контакты</p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Каталог</h2>
+        <br>
+        <p class="text-gray-600">Свеклоуборочная <br>техника</p>
+        <br>
+        <p class="text-gray-600">Картофелеуборочная <br>техника</p>
+        <br>
+        <p class="text-gray-600">Транспортеры MEDO</p>
+        <br>
+        <p class="text-gray-600">Транспортеры MEDO</p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Блог</h2>
+        <br>
+        <p class="text-gray-600">Новости</p>
+        <br>
+        <p class="text-gray-600">События</p>
+        <br>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Адрес</h2>
+        <p class="text-gray-600">юридический и фактический:</p>
+        <p class="text-black"><b>117638, Россия, г. Москва, <br>ул. Криворожская, д. 6А, <br> стр. 2, пом. 236</b></p>
+        <br>
+        <p class="text-gray-600">адрес производства</p>
+        <p class="text-black"><b>г. Брянск, Московский проезд, д10а</b></p>
+      </div>
+      <div>
+        <h2 class="text-2xl text-black">Контакты</h2>
+        <br>
+        <p class="text-gray-600">звонок бесплатный</p>
+        <p class="text-black"><b>8 800 505 72 32</b></p>
+        <br>
+        <p class="text-gray-600">электронная почта</p>
+        <p class="text-black"><b>info@kd-grupp.com</b></p>
+        <br>
+        <button style="color:#36895F; border: solid 2px #36895F; border-radius: 25px;" class="w-40 h-10">написать
+          нам</button>
+      </div>
+    </div>
+    <div>
+      <div class="flex justify-between">
+        <p class="text-gray-600 mx-20">© 2020 ООО «КД-Групп». Все права защищены</p>
+        <p class="text-gray-600 relative right-20">Разработка и продвижение SilverDuck</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="./script.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>

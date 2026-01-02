@@ -1,0 +1,18 @@
+
+
+#h1-gradiend {
+    background: linear-gradient(82.23deg, #36895F -1.99%, #00552F 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+#h1-gradiend:hover{
+    color: white;
+}
+
+#img-1:hover{
+    background: linear-gradient(82.23deg, #2f333171 -1.99%, #788a82 );;
+    color: white;
+}
